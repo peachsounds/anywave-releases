@@ -12,6 +12,6 @@ AnyWave helps you adapt music to any duration while preserving musical integrity
 
 ## Links
 
-- **Website**: [beta.peachsounds.com](https://beta.peachsounds.com)
-- **Support**: [GitHub Issues](https://github.com/peachsounds/anywave-releases/issues)
+- **Website**: [AnyWave.ai](https://AnyWave.ai)
+- **Support**: [GitHub Issues](https://github.com/peachsounds-tech/anywave-releases/issues)
 
